@@ -1,0 +1,15 @@
+# Ruby
+log/*
+tmp/*
+vendor/bundle
+.bundle
+
+# Node
+node_modules/
+
+# Env
+.env
+.env.*
+
+# Docker
+*.pid
